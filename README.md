@@ -11,6 +11,9 @@ own, shows what is duplicated, broken or oversized, and packs the environment in
 integrity checks and optional encryption) so you can reinstall it in a few clicks. Everything is **local**:
 nothing leaves your machine.
 
+**CEM is a free download**: no payment, no registration, no trial period, for any non-commercial use →
+**[download the latest version](https://github.com/luizdione/Platform_CEM/releases/latest)**.
+
 CEM **never** modifies, intercepts or reverse-engineers Claude Code or any Anthropic software: it only reads
 and writes documented local files that belong to you, and it changes something only when you tell it to
 (create a backup, restore, apply a fix).
